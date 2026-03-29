@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+}
+
+.conainer {
+  width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+ol,
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
